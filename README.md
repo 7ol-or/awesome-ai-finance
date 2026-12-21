@@ -46,6 +46,7 @@ MCP (Model Context Protocol) servers that plug financial data and trading APIs d
 | [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) | 250+ Financial Modeling Prep API tools covering stock financials, technical indicators, insider trading, SEC filings, earnings, crypto, and forex. | ![Stars](https://img.shields.io/github/stars/imbenrabi/Financial-Modeling-Prep-MCP-Server?style=flat-square) | 2026-06-27 | Apache-2.0 |
 | [kukapay/crypto-indicators-mcp](https://github.com/kukapay/crypto-indicators-mcp) | MCP server providing cryptocurrency technical analysis indicators (MACD, RSI, Bollinger Bands) and strategy signals via CCXT for AI trading agents. | ![Stars](https://img.shields.io/github/stars/kukapay/crypto-indicators-mcp?style=flat-square) | 2025-12-06 | MIT |
 | [stefanoamorelli/fred-mcp-server](https://github.com/stefanoamorelli/fred-mcp-server) | Federal Reserve Economic Data (FRED) MCP server — gives AI assistants access to 800,000+ macroeconomic time series for market context and macro analysis. | ![Stars](https://img.shields.io/github/stars/stefanoamorelli/fred-mcp-server?style=flat-square) | 2026-05-16 | AGPL-3.0 |
+| [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) | Free hosted remote MCP (12 tools, no API key) for Korean equities — KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures and earnings. | ![Stars](https://img.shields.io/github/stars/na77tech-creator/aikstockdata?style=flat-square) | 2026-12-21 | - |
 
 ### Trading Execution
 
